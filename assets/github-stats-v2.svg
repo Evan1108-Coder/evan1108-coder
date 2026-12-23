@@ -22,7 +22,7 @@
   <rect class="icon-bg" x="24" y="103" width="24" height="24" rx="6"/>
   <text class="icon-text" x="36" y="115">C</text>
   <text class="label" x="58" y="118">Total Commits:</text>
-  <text class="value" x="245" y="118">734</text>
+  <text class="value" x="245" y="118">735</text>
   <rect class="icon-bg" x="24" y="133" width="24" height="24" rx="6"/>
   <text class="icon-text" x="36" y="145">PR</text>
   <text class="label" x="58" y="148">Total PRs:</text>
@@ -30,7 +30,7 @@
   <rect class="icon-bg" x="24" y="163" width="24" height="24" rx="6"/>
   <text class="icon-text" x="36" y="175">!</text>
   <text class="label" x="58" y="178">Total Issues:</text>
-  <text class="value" x="245" y="178">0</text>
+  <text class="value" x="245" y="178">1</text>
 
   <circle class="ring-bg" cx="355" cy="101" r="46"/>
   <circle class="ring" cx="355" cy="101" r="46"/>
